@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'" />
+    <title>Privacy policy · Chatterbox Studio</title>
+    <link rel="icon" type="image/svg+xml" href="../brand/favicon.svg" />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Privacy policy</h1>
+      <p class="small">Chatterbox Studio · last updated 22 December 2026</p>
+
+      <p>
+        Chatterbox Studio is a desktop program for making narrated videos and publishing them. Its owner runs it on their own Windows computer and
+        uses it to publish to their own YouTube channel, Facebook Page, Instagram professional account and TikTok account. It is not a hosted
+        service: there is no Chatterbox Studio server and no user accounts. This policy explains what the program receives from those platforms, what it
+        does with it, where it keeps it, and how to remove it.
+      </p>
+
+      <h2>What the studio receives</h2>
+      <p>Only when you connect an account and approve the permissions the platform shows you. From each platform:</p>
+      <ul>
+        <li>
+          <b>YouTube (Google):</b> the channel's ID, title, handle and picture address. Permissions: upload videos, and view the channel (used to read
+          the channel's details, its recent uploads and the processing status of videos the studio uploaded).
+        </li>
+        <li>
+          <b>Facebook:</b> your Facebook user ID and name, the Pages you manage (each Page's ID, name, picture address and your role on it) and a Page
+          access token for each Page.
+        </li>
+        <li>
+          <b>Instagram:</b> for an Instagram professional account linked to one of those Pages, its ID, username, name and profile picture address.
+        </li>
+        <li><b>TikTok:</b> your TikTok user IDs, display name and profile picture address. Permissions: basic profile, and upload videos to your drafts.</li>
+        <li><b>From every platform:</b> access tokens (and refresh tokens where the platform issues them), when they expire, and the permissions you granted.</li>
+      </ul>
+      <p>
+        The studio does not read your messages, comments, followers, friends, insights, ads or payment details. It collects no analytics and no
+        information about other people.
+      </p>
+
+      <h2>What it is used for</h2>
+      <ul>
+        <li>to show you which accounts are connected and whether each connection still works;</li>
+        <li>
+          to check each connection when you press <b>Test</b>, and once a week by itself while the studio is open (a read-only check, which also stops
+          Google from ending an unused sign-in);
+        </li>
+        <li>
+          to upload the videos you choose, with the title, description, tags, visibility and audience setting you set, to the account you choose, only when you press
+          the button to do it;
+        </li>
+        <li>to cancel the studio's access at the platform when you disconnect.</li>
+      </ul>
+      <p>It is not used for advertising, for profiling, or to train AI models, and it is not sold or given to anyone.</p>
+
+      <h2>Your videos and other content</h2>
+      <p>
+        Videos, audio, images and captions are made and kept on the computer where the studio runs. A video and its details leave that computer only
+        when you upload it, and then only to the platform you picked. After that, the platform's own terms and privacy policy apply to it.
+      </p>
+
+      <h2>Where it is kept, and how it is protected</h2>
+      <ul>
+        <li>
+          Everything above is stored in the studio's database on that computer. Nothing is stored on this website or on any server run for the
+          studio.
+        </li>
+        <li>
+          Access tokens, refresh tokens and unfinished-upload addresses are encrypted (AES-256-GCM). The encryption key is kept in Windows Credential
+          Manager, not in the database.
+        </li>
+        <li>The studio removes sign-in codes and tokens from its logs, error messages and connection history.</li>
+        <li>The studio's own screen is reachable only from the same computer (127.0.0.1) and refuses requests made by other websites.</li>
+        <li>
+          The studio copies its database once a day and keeps the last 14 copies, plus the last 5 copies made before an update. These copies are on
+          the same computer and hold the tokens in their encrypted form.
+        </li>
+      </ul>
+      <p>
+        This protection also depends on that computer and its Windows account being kept secure. No method of storing data is completely safe, and
+        this policy does not claim otherwise.
+      </p>
+
+      <h2>Who else receives information</h2>
+      <ul>
+        <li>
+          <b>The platforms themselves.</b> The studio talks only to Google (YouTube), Meta (Facebook and Instagram) and TikTok, through their official
+          APIs, and only to do the things listed above.
+        </li>
+        <li>
+          <b>Profile pictures</b> are shown by loading them straight from the platform's servers, which then see that request from your computer.
+        </li>
+        <li>
+          <b>This website</b> is hosted by GitHub Pages. GitHub receives the usual information any website receives, such as your IP address (see
+          <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>). The site sets no
+          cookies and has no analytics. Its sign-in return page runs only in your browser and passes Meta's sign-in answer to the studio on your own
+          computer.
+        </li>
+      </ul>
+      <p>Nothing else is shared, sold or transferred.</p>
+
+      <h2>YouTube and Google</h2>
+      <p>
+        The studio uses YouTube API Services. By connecting a YouTube channel you agree to the
+        <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's use of your information is covered by the
+        <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can remove the studio's access at any time from your
+        <a href="https://myaccount.google.com/permissions">Google Account's third-party connections</a>.
+      </p>
+
+      <h2>How long it is kept</h2>
+      <ul>
+        <li>Tokens: until you disconnect the account, or the platform ends the access.</li>
+        <li>An account's details (name, IDs, picture address): until you press <b>Remove from list</b> after disconnecting.</li>
+        <li>
+          Publishing records (which video went to which account, with the platform's video ID and link) and the connection history (when an account was
+          connected, checked or disconnected): in the studio's database until it is deleted.
+        </li>
+        <li>Database copies: up to 14 days for daily copies; the 5 most recent update copies.</li>
+      </ul>
+
+      <h2>Disconnecting and deleting your data</h2>
+      <ol>
+        <li>In the studio, open <b>Accounts</b> and press <b>Disconnect</b>. This deletes the account's tokens and asks the platform to cancel the studio's access.</li>
+        <li>Press <b>Remove from list</b> to delete the account's remaining details.</li>
+        <li>
+          You can also remove the studio on the platform itself: in Facebook's settings under Business integrations (or Apps and websites), in
+          TikTok's Security &amp; permissions settings, or in your Google Account's third-party connections. The studio's tokens stop working at once.
+        </li>
+        <li>Deleting the studio's workspace folder deletes everything it holds, including the database copies.</li>
+      </ol>
+      <p>
+        Step-by-step instructions are on the <a href="../data-deletion/">data deletion page</a>. If you believe the studio holds information about you
+        and want it deleted, ask through the contact below; it will be deleted, and you'll get a reply when it is done.
+      </p>
+
+      <h2>Children</h2>
+      <p>The studio is not meant for children and is not used to collect information about them.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        When this policy changes, the date at the top changes. Every earlier version stays visible in the public history of
+        <a href="https://github.com/adampopma/studio-site/commits/main">this website's repository</a>.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Questions and deletion requests: open an issue at
+        <a href="https://github.com/adampopma/studio-site/issues">github.com/adampopma/studio-site/issues</a>. Issues are public, so please don't put
+        private details in one; say that you need a private reply and you will get one.
+      </p>
+
+      <footer><a href="../">Chatterbox Studio</a> · <a href="../terms/">Terms</a> · <a href="../data-deletion/">Data deletion</a></footer>
+    </main>
+  </body>
+</html>
